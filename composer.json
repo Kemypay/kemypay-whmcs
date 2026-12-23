@@ -1,0 +1,34 @@
+{
+    "name": "kemypay/kemypay-whmcs",
+    "description": "Official KemyPay payment gateway module for WHMCS: get paid in crypto worldwide and by mobile money, on a secure hosted payment page.",
+    "type": "library",
+    "license": "MIT",
+    "keywords": ["kemypay", "whmcs", "payment gateway", "payments", "crypto", "usdt", "usdc", "mobile money", "invoices"],
+    "homepage": "https://kemypay.com",
+    "support": {
+        "email": "hi@kemypay.com",
+        "docs": "https://docs.kemypay.com",
+        "issues": "https://github.com/Kemypay/kemypay-whmcs/issues",
+        "source": "https://github.com/Kemypay/kemypay-whmcs"
+    },
+    "authors": [
+        { "name": "KemyPay Team", "email": "hi@kemypay.com", "homepage": "https://kemypay.com" }
+    ],
+    "require": {
+        "php": ">=7.4",
+        "ext-curl": "*",
+        "ext-json": "*"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^9.6"
+    },
+    "autoload-dev": {
+        "psr-4": { "KemyPayWhmcs\\Tests\\": "tests/" }
+    },
+    "scripts": {
+        "test": "phpunit"
+    },
+    "config": {
+        "sort-packages": true
+    }
+}

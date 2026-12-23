@@ -1,0 +1,10 @@
+/tests export-ignore
+/examples export-ignore
+/docs export-ignore
+/bin export-ignore
+/.gitattributes export-ignore
+/.gitignore export-ignore
+/composer.json export-ignore
+/composer.lock export-ignore
+/phpunit.xml.dist export-ignore
+/OPEN_QUESTIONS.md export-ignore
